@@ -1,45 +1,99 @@
 # Hi there, I'm Tushar Sonp! 👋
 
-I'm a Python Developer at [Golden Eagle IT Technologies](https://www.linkedin.com/company/geitpl/mycompany/), with 1 year of experience in various technologies including AWS Services, PySpark, Airflow, and more.
-
-## 🚀 Technologies & Tools
-
-- Apache Airflow
-- Amazon Web Services (AWS)
-- AWS Glue :adhesive_bandage:
-- AWS CodeCommit :link:
-- Amazon S3 :file_folder:
-- Amazon Athena :owl:
-- Amazon Elastic MapReduce (EMR) :world_map:
-- Apache Spark :zap:
-- PySpark :sparkles:
-- Seaborn :bar_chart:
-- Pandas :panda_face:
-- NumPy :1234:
-- TensorFlow :robot:
-- OpenCV :eye:
-- Scikit-Learn :chart_with_upwards_trend:
-- Python (Programming Language) :snake:
-- Machine Learning :robot:
-- Deep Learning :brain:
-- Django :django:
-- PostgreSQL :bar_chart:
-- MongoDB
-
+I'm a Data Scientist / GenAI Engineer at [Hexaware Technologies](https://www.linkedin.com/company/hexaware-technologies/), with 3+ years of hands-on experience in **Data Science, Computer Vision, and Generative AI**. I specialize in building Agentic AI workflows, RAG pipelines, and production-grade Computer Vision & LLM solutions for document intelligence use cases.
 
 ## ⚡️ About Me
 
-I'm passionate about leveraging technology to solve complex problems. Over the past year, I've honed my skills in Python development and have gained valuable experience in AWS Services, PySpark, Airflow, and more. I'm eager to tackle new challenges and continue expanding my knowledge in the field of software development.
+With over 3+ years of hands-on experience in Data Science, Computer Vision, and Gen-AI, I have successfully leveraged a diverse skill set to drive impactful insights and solutions. Proficient in Python, TensorFlow/Keras, PyTorch, Transformers, Gen-AI, LLMs, Transfer Learning, AWS Services, and Power BI.
+
+## 🚀 Technologies & Tools
+
+**Languages**
+- Python :snake:
+- SQL :bar_chart:
+
+**AI/ML Concepts**
+- Machine Learning :robot:
+- Deep Learning :brain:
+- Computer Vision :eye:
+- NLP
+- Generative AI (GenAI)
+- Large Language Models (LLMs)
+- Fine-tuning
+- Retrieval-Augmented Generation (RAG)
+- GANs
+- Transfer Learning
+
+**Frameworks / Tools**
+- PyTorch :fire:
+- TensorFlow / Keras :robot:
+- Transformers :sparkles:
+- HuggingFace :hugging_face:
+- LlamaIndex
+- LangChain :link:
+- Datasets
+- OpenAI
+- Ultralytics
+- Ollama
+- FastAPI :zap:
+- Django :django:
+- OpenCV :eye:
+- LabelImg / Label-Studio
+- Scikit-Learn :chart_with_upwards_trend:
+- Pandas :panda_face:
+- NumPy :1234:
+- Seaborn :bar_chart:
+
+**Cloud (AWS)**
+- Amazon Bedrock
+- Amazon Textract
+- Amazon SageMaker
+- Amazon EC2
+- Amazon EMR :world_map:
+- AWS Glue :adhesive_bandage:
+- Amazon Athena :owl:
+- Amazon DynamoDB
+- AWS Lambda
+- Amazon S3 :file_folder:
+- AWS CodeCommit :link:
+- Apache Airflow
+
+**Databases / Vector DB**
+- Qdrant DB
+- FAISS
+- MySQL
+- PostgreSQL :bar_chart:
+- MongoDB
+
+**Version Control**
+- Git
+- GitLab
+- Bitbucket
+- Jenkins
+
+**Deployment**
+- Docker :whale:
 
 ## 🌟 Roles and Responsibilities
 
-- Currently working on a Data Engineering Project using cloud platforms such as AWS (EMR, AWS Glue, Athena, CodeCommit, S3, EC2) with PySpark to create ETL pipelines and Airflow to schedule ETL jobs.
-- Designed, developed, and maintained end-to-end ETL (Extract, Transform, Load) pipelines using AWS services, Airflow, and Matillion to ensure efficient and reliable data processing and integration.
-- Utilized PySpark as the primary programming language to implement data transformations, data quality checks, and other data manipulation tasks, optimizing pipeline performance.
-- Played a key role in establishing and maintaining data lineage documentation using Alation, enabling clear visibility into data flow and transformations for compliance and auditing purposes.
-- Actively participated in Agile development methodologies by utilizing Atlassian suite tools such as Jira for issue tracking and Confluence for documentation, ensuring efficient project management and communication.
-- Optimized AWS resources usage by implementing cost-effective solutions, such as resource scaling, spot instances, and utilizing serverless architectures, resulting in reduced operational costs.
-
+- Developed Agentic AI workflows on AWS Bedrock for autonomous, multi-step task execution.
+- Built RAG pipelines using open-source LLMs to enable accurate, context-aware responses.
+- Integrated and optimized LLMs (LLaMA, Mistral) with LangChain/LlamaIndex for GenAI solutions.
+- Utilized AWS Bedrock services for scalable LLM inference, fine-tuning, and knowledge base management.
+- Designed and fine-tuned ICR/OCR models for various document types, improving detection & extraction accuracy.
+- Developed and optimized workflows for extracting data from diverse document types, including MER, TeleMER, Diagnostics Reports, KYC documents, and finance-related documents. Worked extensively with KYC, medical, and financial documents.
+- Leveraged Generative AI (GenAI), LLMs, and RAG to enhance document data extraction, summarization, and classification for medical and finance-related documents.
+- Utilized Transformers, including Vision Transformers, to improve document parsing, classification, and information retrieval.
+- Integrated OpenAI tools to enhance accuracy and efficiency in document summarization and data extraction processes.
+- Deployed and integrated advanced Computer Vision (CV) and Generative AI models into production environments for scalable document processing solutions.
+- Collaborated closely with product managers and software engineers to align technical solutions with product requirements.
+- Analyzed large datasets to identify patterns and trends.
+- Implemented computer vision applications using OpenCV for tasks such as image segmentation, object detection, and feature extraction.
+- Applied transfer learning techniques to leverage pre-trained models for specific tasks, improving efficiency and performance.
+- Fine-tuned hyperparameters and optimized models to achieve better accuracy and generalization on diverse datasets.
+- Worked closely with software developers, data engineers, and domain experts to integrate computer vision solutions into larger software systems.
+- Utilized project management tools like Jira and Microsoft Teams; familiar with version control systems such as Git, Bitbucket, and GitHub.
+- Collaborated with cross-functional teams to ensure project success.
 
 ## 📈 GitHub Stats
 
@@ -48,13 +102,12 @@ I'm passionate about leveraging technology to solve complex problems. Over the p
 
 ## 🌱 Currently Learning
 
-- [Technology/Tool Working On](https://example.com) - Python Programming | PySpark | AWS | Machine Learning | Deep Learning | TensorFlow | OpenCV | Django| Flask | PostgresSQL | MySQL | MongoDB.
+- Agentic AI Frameworks | Advanced RAG Architectures | LLM Fine-tuning | Vision Transformers | AWS Bedrock
 
-## 📫 Get in touch
+## 📫 Get in Touch
 
 - LinkedIn: [Tushar Sonp](https://www.linkedin.com/in/tushar-sonp-7022b120b/)
 - Twitter: [@tushar_sonp](https://twitter.com/TSonp71590)
+- Email: tusharsonp303@gmail.com
 
 Feel free to reach out and connect!
-- Email: tusharsonp303@gmail.com
-- Contact No.: [+91 8085545457](https://example.com)
