@@ -4,7 +4,7 @@ I'm a Data Scientist / GenAI Engineer at [Hexaware Technologies](https://www.lin
 
 ## ⚡️ About Me
 
-With over 3+ years of hands-on experience in Data Science, Computer Vision, and Gen-AI, I have successfully leveraged a diverse skill set to drive impactful insights and solutions. Proficient in Python, TensorFlow/Keras, PyTorch, Transformers, Gen-AI, LLMs, Transfer Learning, AWS Services, and Power BI.
+With over 4+ years of hands-on experience in Data Science, Computer Vision, and Gen-AI, I have successfully leveraged a diverse skill set to drive impactful insights and solutions. Proficient in Python, TensorFlow/Keras, PyTorch, Transformers, Gen-AI, LLMs, Transfer Learning, AWS Services, and Power BI.
 
 ## 🚀 Technologies & Tools
 
@@ -29,8 +29,10 @@ With over 3+ years of hands-on experience in Data Science, Computer Vision, and 
 - TensorFlow / Keras :robot:
 - Transformers :sparkles:
 - HuggingFace :hugging_face:
-- LlamaIndex
 - LangChain :link:
+- LangGraph
+- LangSmith/Langfuse
+- LlamaIndex
 - Datasets
 - OpenAI
 - Ultralytics
